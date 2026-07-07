@@ -1,0 +1,20 @@
+# Python files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+ENV/
+
+# Local configuration
+.env
+
+# Vector store index cache (built via src/build_index.py)
+faiss_index/
+
+# IDE / System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
